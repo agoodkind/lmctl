@@ -1,4 +1,4 @@
-# golangci-lint: generated_at=2026-11-10T10:05:47Z
+# golangci-lint: generated_at=2026-12-10T06:28:49Z
 evict.go:67:6: variable name 'm' is too short for the scope of its usage (varnamelen)	# golangci-lint:first_added=2026-11-08T23:03:18Z last_seen=2026-11-10T10:05:47Z
 evict.go:123:4: continue with no blank line before (nlreturn)	# golangci-lint:first_added=2026-11-08T23:03:18Z last_seen=2026-11-10T10:05:47Z
 evict.go:56:29: Magic number: 1024, in <operation> detected (mnd)	# golangci-lint:first_added=2026-11-08T23:03:18Z last_seen=2026-11-10T10:05:47Z
